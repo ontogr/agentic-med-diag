@@ -206,3 +206,4 @@ qa_results.json
 **/.claude/settings.local.json
 data/
 data/iu/radgraph_v1/
+data/iu/finalization_v1/
