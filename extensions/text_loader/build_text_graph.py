@@ -229,7 +229,7 @@ async def export_reports(
     args: argparse.Namespace,
 ) -> None:
     """Run GPU extraction with per-study checkpoints."""
-    import flair
+
     import torch
     from huggingface_hub import HfApi, snapshot_download
 
