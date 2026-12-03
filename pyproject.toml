@@ -51,6 +51,7 @@ dependencies = [
   "inflect>=7.5.0",
   "polars>=1.42.0",
   "lxml>=5.3.0",
+  "loguru>=0.8.0",
 ]
 
 [project.optional-dependencies]
