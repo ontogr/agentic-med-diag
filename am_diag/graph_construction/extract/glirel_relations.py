@@ -95,7 +95,11 @@ class GLiRELRelationExtractor(Extractor):
         if self._model is None:
             from glirel import GLiREL  # noqa: PLC0415
 
-            self._model = GLiREL.from_pretrained(self._config.glirel_model)
+            self._model = GLiREL.from_pretrained(
+                self._config.glirel_model,
+                proxies=None,
+                resume_download=False,
+            )
         return self._model
 
     async def extract(
