@@ -333,8 +333,6 @@ async def export_reports(
         use_llm_resolution=False,
     )
 
-    flair.device = torch.device("cuda")
-
     ner = GLiNEREntityExtractor(config, SCHEMA)
     re_model = GLiRELRelationExtractor(config, SCHEMA)
 
